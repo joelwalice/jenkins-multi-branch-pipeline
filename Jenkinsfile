@@ -16,7 +16,7 @@ pipeline {
                     } else {
                         RUN_MODE = "other"
                     }
-
+                    
                     echo "RUN_MODE = ${RUN_MODE}"
                 }
             }
